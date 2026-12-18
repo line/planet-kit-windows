@@ -9,7 +9,7 @@ For detailed information on APIs, please refer to the following documents. [API 
 
 ## Issues and Inquiries
 
-Please file any issues or inquiries you have to our representative or dl_planet_help@linecorp.com.
+Please file any issues or inquiries you have to our representative or ml-planet-contact@linecorp.com.
 Your opinions are always welcome. 
 
 ## FAQ
